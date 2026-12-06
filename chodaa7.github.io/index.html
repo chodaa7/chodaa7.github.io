@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="choda – portfolio: web, Python, Arduino, UI dizajn">
+  <meta name="theme-color" content="#0a0c11">
+  <title>choda · portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="bg-glow" aria-hidden="true"></div>
+
+  <!-- NAVIGACIJA -->
+  <nav class="nav">
+    <a href="#top" class="logo">choda<span>.</span></a>
+    <div class="nav-links">
+      <a href="#projekti" data-sr="Projekti" data-en="Projects">Projekti</a>
+      <a href="#vestine" data-sr="Veštine" data-en="Skills">Veštine</a>
+      <a href="#umetnost" data-sr="Umetnost" data-en="Art">Umetnost</a>
+      <a href="#kontakt" data-sr="Kontakt" data-en="Contact">Kontakt</a>
+    </div>
+    <button class="lang" id="langBtn" aria-label="Promeni jezik">EN</button>
+  </nav>
+
+  <main id="top">
+
+    <!-- HERO -->
+    <header class="hero">
+      <p class="eyebrow" data-sr="Beograd · Web · Python · Arduino" data-en="Belgrade · Web · Python · Arduino">Beograd · Web · Python · Arduino</p>
+      <h1>
+        <span data-sr="Ćao, ja sam" data-en="Hi, I'm">Ćao, ja sam</span>
+        <span class="grad">choda</span>
+      </h1>
+      <p class="lead"
+         data-sr="Pravim stvari koje rade: od glasovnog asistenta koji upravlja računarom, preko Arduina koji pali svetlo sa telefona, do sajtova i UI dizajna."
+         data-en="I build things that work: from a voice assistant that runs my computer, to an Arduino that switches the lights from my phone, to websites and UI design.">
+        Pravim stvari koje rade: od glasovnog asistenta koji upravlja računarom, preko Arduina koji pali svetlo sa telefona, do sajtova i UI dizajna.
+      </p>
+      <div class="hero-btns">
+        <a href="#projekti" class="btn primary" data-sr="Pogledaj projekte" data-en="See projects">Pogledaj projekte</a>
+        <a href="#kontakt" class="btn" data-sr="Kontakt" data-en="Contact">Kontakt</a>
+      </div>
+    </header>
+
+    <!-- PROJEKTI -->
+    <section id="projekti" class="section">
+      <h2 data-sr="Projekti" data-en="Projects">Projekti</h2>
+
+      <div class="filters" role="tablist">
+        <button class="filter active" data-filter="all" data-sr="Sve" data-en="All">Sve</button>
+        <button class="filter" data-filter="ai" data-sr="AI i Python" data-en="AI & Python">AI i Python</button>
+        <button class="filter" data-filter="hw" data-sr="Hardver" data-en="Hardware">Hardver</button>
+        <button class="filter" data-filter="web" data-sr="Web" data-en="Web">Web</button>
+        <button class="filter" data-filter="design" data-sr="Dizajn" data-en="Design">Dizajn</button>
+      </div>
+
+      <div class="grid">
+
+        <!-- Jarvis -->
+        <article class="card featured" data-cat="ai">
+          <div class="thumb" style="--c1:#3b82f6;--c2:#8b5cf6">
+            <!-- Kad imaš sliku: <img src="img/jarvis.png" alt="Jarvis"> -->
+            <span class="thumb-icon">🎙️</span>
+          </div>
+          <div class="card-body">
+            <h3>Jarvis</h3>
+            <p data-sr="Lokalni glasovni asistent za Ubuntu. Razume govor, otvara aplikacije, pušta muziku, upravlja prozorima i zvukom, i uči nove komande. Sve radi lokalno, bez clouda. Ima i web daljinski za telefon preko Tailscale-a."
+               data-en="A local voice assistant for Ubuntu. It understands speech, opens apps, plays music, controls windows and audio, and learns new commands. Everything runs locally, no cloud. It also has a web remote for the phone over Tailscale.">
+              Lokalni glasovni asistent za Ubuntu. Razume govor, otvara aplikacije, pušta muziku, upravlja prozorima i zvukom, i uči nove komande. Sve radi lokalno, bez clouda. Ima i web daljinski za telefon preko Tailscale-a.
+            </p>
+            <ul class="tags"><li>Python</li><li>Faster-Whisper</li><li>Ollama</li><li>Piper TTS</li><li>Tailscale</li></ul>
+          </div>
+        </article>
+
+        <!-- Prekidač -->
+        <article class="card featured" data-cat="hw">
+          <div class="thumb" style="--c1:#f59e0b;--c2:#ef4444">
+            <span class="thumb-icon">💡</span>
+          </div>
+          <div class="card-body">
+            <h3 data-sr="Bluetooth prekidač za svetlo" data-en="Bluetooth light switch">Bluetooth prekidač za svetlo</h3>
+            <p data-sr="Arduino sa servo motorom i drvenom polugom pritiska običan zidni prekidač, bez diranja instalacije. Upravlja se preko BLE modula i moje PWA aplikacije na telefonu, sa finim podešavanjem položaja servoa."
+               data-en="An Arduino with a servo and a wooden lever flips a regular wall switch, without touching the wiring. It's controlled over a BLE module from my own PWA phone app, with fine-tuning of the servo position.">
+              Arduino sa servo motorom i drvenom polugom pritiska običan zidni prekidač, bez diranja instalacije. Upravlja se preko BLE modula i moje PWA aplikacije na telefonu, sa finim podešavanjem položaja servoa.
+            </p>
+            <ul class="tags"><li>Arduino</li><li>C++</li><li>BLE</li><li>Web Bluetooth</li><li>PWA</li></ul>
+          </div>
+        </article>
+
+        <!-- Maraton -->
+        <article class="card" data-cat="web">
+          <div class="thumb" style="--c1:#1e3a8a;--c2:#dc2626">
+            <span class="thumb-icon">🏃</span>
+          </div>
+          <div class="card-body">
+            <h3 data-sr="40. Beogradski maraton" data-en="40th Belgrade Marathon">40. Beogradski maraton</h3>
+            <p data-sr="Hakaton sajt napravljen u timu: odbrojavanje do trke, kartice sa distancama, ruta sa kontrolnim tačkama, prijava sa email verifikacijom i statistika dostupna samo ulogovanim korisnicima."
+               data-en="A hackathon website built as a team: race countdowns, distance cards, a route with checkpoints, sign-up with email verification and stats available only to logged-in users.">
+              Hakaton sajt napravljen u timu: odbrojavanje do trke, kartice sa distancama, ruta sa kontrolnim tačkama, prijava sa email verifikacijom i statistika dostupna samo ulogovanim korisnicima.
+            </p>
+            <ul class="tags"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>EmailJS</li><li data-sr="Hakaton" data-en="Hackathon">Hakaton</li></ul>
+          </div>
+        </article>
+
+        <!-- Šara -->
+        <article class="card" data-cat="design">
+          <div class="thumb" style="--c1:#7c3aed;--c2:#ec4899">
+            <span class="thumb-icon">🛍️</span>
+          </div>
+          <div class="card-body">
+            <h3>Šara</h3>
+            <p data-sr="Prototip online prodavnice u Figmi: izlog, korpa i plaćanje, u tamnom glassmorphism stilu."
+               data-en="An online store prototype in Figma: storefront, cart and checkout, in a dark glassmorphism style.">
+              Prototip online prodavnice u Figmi: izlog, korpa i plaćanje, u tamnom glassmorphism stilu.
+            </p>
+            <ul class="tags"><li>Figma</li><li>UI/UX</li><li>Prototyping</li></ul>
+          </div>
+        </article>
+
+        <!-- PULS -->
+        <article class="card" data-cat="design">
+          <div class="thumb" style="--c1:#10b981;--c2:#0ea5e9">
+            <span class="thumb-icon">🎧</span>
+          </div>
+          <div class="card-body">
+            <h3>PULS</h3>
+            <p data-sr="Dizajn mobilnog muzičkog plejera u Figmi, rađen za predmet Dizajn interfejsa."
+               data-en="A mobile music player design in Figma, made for an Interface Design course.">
+              Dizajn mobilnog muzičkog plejera u Figmi, rađen za predmet Dizajn interfejsa.
+            </p>
+            <ul class="tags"><li>Figma</li><li>Mobile UI</li></ul>
+          </div>
+        </article>
+
+        <!-- Kalkulator -->
+        <article class="card half" data-cat="web">
+          <div class="thumb" style="--c1:#475569;--c2:#0f172a">
+            <span class="thumb-icon">🧮</span>
+          </div>
+          <div class="card-body">
+            <h3 data-sr="Kalkulator" data-en="Calculator">Kalkulator</h3>
+            <p data-sr="Kalkulator napravljen od nule u čistom HTML-u, CSS-u i JavaScript-u."
+               data-en="A calculator built from scratch in plain HTML, CSS and JavaScript.">
+              Kalkulator napravljen od nule u čistom HTML-u, CSS-u i JavaScript-u.
+            </p>
+            <ul class="tags"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
+            <!-- <a class="link" href="https://github.com/chodaa7/..." target="_blank">GitHub →</a> -->
+          </div>
+        </article>
+
+        <!-- Moja lična karta -->
+        <article class="card half" data-cat="web">
+          <div class="thumb" style="--c1:#0ea5e9;--c2:#6366f1">
+            <span class="thumb-icon">🪪</span>
+          </div>
+          <div class="card-body">
+            <h3 data-sr="Moja lična karta" data-en="My ID card">Moja lična karta</h3>
+            <p data-sr="Lična profil stranica sa ugrađenim medijima, rađena za predmet Web dizajn."
+               data-en="A personal profile page with embedded media, made for a Web Design course.">
+              Lična profil stranica sa ugrađenim medijima, rađena za predmet Web dizajn.
+            </p>
+            <ul class="tags"><li>HTML</li><li>CSS</li></ul>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- VEŠTINE -->
+    <section id="vestine" class="section">
+      <h2 data-sr="Veštine" data-en="Skills">Veštine</h2>
+      <div class="skills">
+        <div class="skill-group glass">
+          <h3>Web</h3>
+          <ul><li>HTML</li><li>CSS</li><li>JavaScript</li><li>PWA</li></ul>
+        </div>
+        <div class="skill-group glass">
+          <h3 data-sr="Programiranje" data-en="Programming">Programiranje</h3>
+          <ul><li>Python</li><li>C++ (Arduino)</li><li data-sr="Lokalni AI (Ollama)" data-en="Local AI (Ollama)">Lokalni AI (Ollama)</li></ul>
+        </div>
+        <div class="skill-group glass">
+          <h3 data-sr="Hardver" data-en="Hardware">Hardver</h3>
+          <ul><li>Arduino</li><li data-sr="Elektronika" data-en="Electronics">Elektronika</li><li>Bluetooth / BLE</li></ul>
+        </div>
+        <div class="skill-group glass">
+          <h3 data-sr="Alati" data-en="Tools">Alati</h3>
+          <ul><li>Linux</li><li>Git</li><li>Figma</li><li>Tailscale</li></ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- UMETNOST -->
+    <section id="umetnost" class="section">
+      <h2 data-sr="Digitalna umetnost" data-en="Digital art">Digitalna umetnost</h2>
+      <p class="sub" data-sr="Crtam na Wacom tabli u Kriti, FireAlpaci i MyPaint-u." data-en="I draw on a Wacom tablet in Krita, FireAlpaca and MyPaint.">Crtam na Wacom tabli u Kriti, FireAlpaci i MyPaint-u.</p>
+      <div class="gallery">
+        <!-- Zameni prazna polja slikama: <img src="img/crtez1.png" alt="Crtež"> -->
+        <div class="art-slot" data-sr="Uskoro" data-en="Coming soon">Uskoro</div>
+        <div class="art-slot" data-sr="Uskoro" data-en="Coming soon">Uskoro</div>
+        <div class="art-slot" data-sr="Uskoro" data-en="Coming soon">Uskoro</div>
+      </div>
+    </section>
+
+    <!-- KONTAKT -->
+    <section id="kontakt" class="section contact glass">
+      <h2 data-sr="Hajde da napravimo nešto" data-en="Let's build something">Hajde da napravimo nešto</h2>
+      <p class="sub" data-sr="Javi se za projekat, saradnju ili samo da pričamo o kodu." data-en="Reach out about a project, a collaboration or just to talk code.">Javi se za projekat, saradnju ili samo da pričamo o kodu.</p>
+      <div class="hero-btns">
+        <a href="https://github.com/chodaa7" target="_blank" rel="noopener" class="btn primary">GitHub</a>
+        <!-- Dodaj email ako želiš: <a href="mailto:tvoj@email.com" class="btn">Email</a> -->
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <p>© <span id="year"></span> choda · <span data-sr="Napravljeno ručno, bez šablona" data-en="Hand-built, no templates">Napravljeno ručno, bez šablona</span></p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
